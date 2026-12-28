@@ -153,7 +153,7 @@ mvn clean package -DskipTests
 
 ---
 
-## 七、实现要点（答辩可讲）
+## 七、实现要点
 
 1. **MVC 分层**：JSP 只负责展示，Servlet 收参数与转发，DAO 封装 JDBC，实体在各层之间传递。
 2. **批量录入**：表单用同名的 `studentId[] / scoreValue[]` 提交，后端按索引配对，逐条校验 0~100，空值跳过。
